@@ -1970,7 +1970,7 @@
 - [microsoft/wslg](https://github.com/microsoft/wslg) - Enabling the Windows Subsystem for Linux to include support for Wayland and X server related scenarios
 - [623637646/996.Leave](https://github.com/623637646/996.Leave) - 逃离996
 - [The-Run-Philosophy-Organization/run](https://github.com/The-Run-Philosophy-Organization/run) - 润学全球官方指定GITHUB，整理润学宗旨、纲领、理论和各类润之实例；解决为什么润，润去哪里，怎么润三大问题； 并成为新中国人的核心宗教，核心信念。
-- [yeasy/docker_practice](https://github.com/yeasy/docker_practice) - 容器领域开山之作，从入门到实战，全网破亿次阅读。| Docker Practice, the first book to introduce container techniques, with real devops practices. Over 100 Million's reads!
+- [yeasy/docker_practice](https://github.com/yeasy/docker_practice) - 容器领域开山之作，从入门到实战，全网破亿次阅读。| The first book to introduce container techniques, with real devops practices. Over 100 Million's reads!
 - [rust-lang/mdBook](https://github.com/rust-lang/mdBook) - Create book from markdown files. Like Gitbook but implemented in Rust
 - [Ewenwan/Ros](https://github.com/Ewenwan/Ros) - 机器人操作系统ROS 语音识别 语义理解 视觉控制 gazebo仿真 雷达建图导航
 - [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) - 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings

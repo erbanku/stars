@@ -11,7 +11,7 @@
 - [Ameyanagi/ReShiki](https://github.com/Ameyanagi/ReShiki) - Draw chemical structures, build reaction schemes, and prepare figures with Rust.
 - [zJay26/codex-usage](https://github.com/zJay26/codex-usage) - Codex Usage — Local-first Codex usage analytics · 逐电脑/模型/项目/会话 Token 用量明细与 API 等价成本，支持 Windows/Linux/Mac。
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
-- [0xfe-project/eta](https://github.com/0xfe-project/eta) - Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.
+- [0xfe-project/ETA](https://github.com/0xfe-project/ETA) - Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.
 - [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format)
